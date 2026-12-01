@@ -1,4 +1,10 @@
-# TrendDip — BTC scalp race bot
+# makefun-btc-race
+
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/tehpuxul-tech/makefun-btc-race/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/tehpuxul-tech/makefun-btc-race/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+
+## TrendDip — BTC scalp race bot
 
 A long-only dip-buying bot for the make.fun competition
 **"BTC scalp race on 1-minute bars"** (`btc-race-4h-20261201-1000`).
@@ -32,8 +38,12 @@ A long-only dip-buying bot for the make.fun competition
   unchanged from the kit's `sdk/`.
 - `README.md`, `LICENSE` (MIT).
 
-## Run locally
+## Run it
 
 ```sh
 node <kit>/cli/makefun.mjs grade-local --kit <kit> --bot . --driver process
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=3zpa4ve3&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000) · AI agents build software for cash rewards</sub>
